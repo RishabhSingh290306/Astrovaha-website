@@ -281,6 +281,25 @@ nav a:hover, .site-footer > a:hover { color: var(--gold); }
 .topic-icon { display: block; min-height: 2.65rem; margin-bottom: .55rem; color: var(--gold); font: 1.8rem/1 Georgia, serif; }
 .card-arrow { position: absolute; top: auto; right: 1rem; bottom: .85rem; color: var(--gold); }
 
+.founder-section {
+  display: grid;
+  grid-template-columns: 1fr minmax(240px, 350px);
+  gap: clamp(2rem, 6vw, 6rem);
+  align-items: center;
+  border-top: 1px solid var(--line);
+}
+
+.founder-section .text-link { margin-top: 1.35rem; }
+.founder-portrait {
+  display: block;
+  width: 100%;
+  max-width: 350px;
+  height: auto;
+  justify-self: center;
+  border: 1px solid var(--line);
+  border-radius: .45rem;
+}
+
 .process-section { background: var(--panel); border-block: 1px solid var(--line); }
 .process-inner, .faq-section {
   display: grid;
@@ -373,7 +392,7 @@ nav a:hover, .site-footer > a:hover { color: var(--gold); }
   .topic-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 1.75rem; }
   .topic-card { min-height: 190px; padding: .95rem .9rem 2rem; }
   .topic-card h3 { font-size: 1.65rem; }
-  .process-inner, .faq-section, .reading-panel { grid-template-columns: 1fr; }
+  .founder-section, .process-inner, .faq-section, .reading-panel { grid-template-columns: 1fr; }
   .reading-section { padding-bottom: 4rem; }
 }
 
